@@ -1,0 +1,60 @@
+body{
+    height: 100vh;
+    width: 100%;
+    margin: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: darkcyan;
+}
+
+.profile-card{
+    height: 70vh;
+    width: 25%;
+    background-color: white;
+    border-radius: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 15px 15px 15px lightcyan;
+}
+
+.image{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+
+}
+
+img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+
+}
+
+.name-bio{
+    height: 120px;
+    width: 280px;
+    padding: 0%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hobbies{
+    height: 100px;
+    width: 150px;
+}
+
+.icons:hover{
+    cursor: pointer;
+
+}
+i:hover{
+    color: cyan;
+}
+
+
